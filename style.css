@@ -1,0 +1,92 @@
+/* Pengaturan dasar dan font */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #befd03; /* Warna latar belakang ringan */
+    margin: 0;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container utama untuk membatasi lebar konten */
+.container {
+    width: 100%;
+    max-width: 650px; /* Lebar maksimum sesuai estimasi tampilan gambar */
+    padding: 0 15px;
+}
+
+/* Styling untuk foto profil */
+.profile-pic-container {
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Membuat gambar menjadi lingkaran */
+    object-fit: cover;
+    border: 4px solid #ffffff; /* Border putih tipis di sekeliling foto */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+}
+
+/* Styling untuk kartu (card) */
+.card {
+    background-color: #ffffff; /* Latar belakang putih */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Bayangan kartu yang lebih tegas */
+    padding: 25px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Styling untuk judul setiap kartu */
+.card-title {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #22ff00; /* Warna biru untuk judul, seperti pada gambar */
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    /* Efek garis bawah tipis seperti pada gambar */
+    border-left: 5px solid #00ff2f;
+    padding-left: 10px;
+}
+
+/* Menghilangkan border-left untuk Contact dan About Me (hanya Projects yang menunjukkannya di gambar) */
+.card:not(:nth-child(3)) .card-title {
+    border-left: none;
+    padding-left: 0;
+    color: #333; /* Mengubah warna judul kembali hitam/abu-abu gelap */
+    /* Tambahkan garis bawah tipis seperti pada gambar */
+    padding-bottom: 0;
+    margin-bottom: 15px;
+}
+
+/* Styling khusus untuk bagian Projects (item di dalam kartu) */
+.project-item {
+    margin-bottom: 15px;
+}
+
+.project-item:last-child {
+    margin-bottom: 0;
+}
+
+.project-item p {
+    margin: 0;
+    font-size: 0.95em;
+}
+
+/* Styling khusus untuk detail kontak */
+.contact-details p {
+    margin: 5px 0;
+    font-size: 0.95em;
+}
+
+/* Styling untuk link (email, instagram) agar terlihat seperti link di gambar */
+.contact-details strong {
+    color: #00ff04; /* Warna biru */
+    font-weight: 400; /* Tidak terlalu tebal */
+}
